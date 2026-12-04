@@ -7,6 +7,6 @@ dependencies:
   version: 1.4.0
 - name: onecx-k8s-db-postgresql-operator
   repository: oci://ghcr.io/onecx/charts
-  version: 1.2.0-rc.35
-digest: sha256:ac7c3f7b9a610ab66c60cfa8e07972f5848ffdda746ad436bac25ec492205cdb
-generated: "2026-12-04T14:06:32.429006257Z"
+  version: 1.2.0
+digest: sha256:bdefb6732a792598ad0126f2badbf345b6597267231bc2320a6770e66debc047
+generated: "2026-12-04T14:08:15.471272697Z"
